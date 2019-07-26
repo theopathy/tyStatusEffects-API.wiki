@@ -21,7 +21,7 @@ debuff_sickness.icon = "wicons/02_3.png"
 ### Attributes
 Attributes are static values that affect the player in predictable ways and are efficient and cheap ways to add drugs. They scale based on the amount of stacks, and the value its self is a float percentage. 0.2 Is 120% of the orignal value, so 
 ```lua 
-drug.attributes = {["health"]=-0.5}
+drug.attributes = {["health"]=0.5}
 ```
 
 gives the player 50% more health.
