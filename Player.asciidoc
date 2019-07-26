@@ -1,0 +1,13 @@
+# Server
+
+[source,lua]
+player:addStatus(string ID, int Duration = 30, int stacks = 1) --> Gives the player a status effect by the string of a status effect.
+
+[source,lua]
+player:addStatusByID(int ID, int Duration = 30, int stacks = 1) --> Gives the player a status effect by a UID
+
+[source,lua]
+player:removeState(string ID, int amountOfStacks) --> Remove
+
+[source,lua]
+player:removeStateByID(int ID, int amountOfStacks) --> Remove
