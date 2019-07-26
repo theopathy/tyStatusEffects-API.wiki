@@ -1,13 +1,19 @@
 # Server
 
 [source,lua]
-player:addStatus(string ID, int Duration = 30, int stacks = 1) --> Gives the player a status effect by the string of a status effect.
+player:addStatus(string ID, int Duration = 30, int stacks = 1) 
+-->Gives the player a status effect by the string of a status effect.
 
 [source,lua]
-player:addStatusByID(int ID, int Duration = 30, int stacks = 1) --> Gives the player a status effect by a UID
+player:addStatusByID(int ID, int Duration = 30, int stacks = 1) 
+--> Gives the player a status effect by a UID
 
 [source,lua]
-player:removeState(string ID, int amountOfStacks) --> Remove
+player:removeState(string ID, int amountOfStacks = nil) 
+--> Remove state or amount of stacks by string ID.
+--  If amountOFStacks = nil then it removes the state while a postive int will remove the amount of stacks.
 
 [source,lua]
-player:removeStateByID(int ID, int amountOfStacks) --> Remove
+player:removeStateByID(int ID, int amountOfStacks) 
+--> Remove state or amount of stacks by int ID.
+--  If amountOFStacks = nil then it removes the state while a postive int will remove the amount of stacks.
